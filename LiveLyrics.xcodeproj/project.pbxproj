@@ -6,20 +6,74 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F3B1AA0D2EBBE2000090B177 /* LiveLyricsWidgetExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F3B1AA012EBBE2000090B177 /* LiveLyricsWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F3B1AA0A2EBBE2000090B177 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F3A2AD272EBBE1FA0090B177 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3B1AA062EBBE2000090B177;
+			remoteInfo = LiveLyricsWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F3B1AA0C2EBBE2000090B177 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F3B1AA0D2EBBE2000090B177 /* LiveLyricsWidgetExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		F3A2AD2F2EBBE1FB0090B177 /* LiveLyrics.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiveLyrics.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3B1AA012EBBE2000090B177 /* LiveLyricsWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LiveLyricsWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F3B1AA0E2EBBE2000090B177 /* Exceptions for "LiveLyrics" folder in "LiveLyricsWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/LyricsActivityAttributes.swift,
+			);
+			target = F3B1AA062EBBE2000090B177 /* LiveLyricsWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F3A2AD312EBBE1FB0090B177 /* LiveLyrics */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F3B1AA0E2EBBE2000090B177 /* Exceptions for "LiveLyrics" folder in "LiveLyricsWidgetExtension" target */,
+			);
 			path = LiveLyrics;
+			sourceTree = "<group>";
+		};
+		F3B1AA022EBBE2000090B177 /* LiveLyricsWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LiveLyricsWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		F3A2AD2C2EBBE1FB0090B177 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3B1AA042EBBE2000090B177 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +87,7 @@
 			isa = PBXGroup;
 			children = (
 				F3A2AD312EBBE1FB0090B177 /* LiveLyrics */,
+				F3B1AA022EBBE2000090B177 /* LiveLyricsWidget */,
 				F3A2AD302EBBE1FB0090B177 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +96,7 @@
 			isa = PBXGroup;
 			children = (
 				F3A2AD2F2EBBE1FB0090B177 /* LiveLyrics.app */,
+				F3B1AA012EBBE2000090B177 /* LiveLyricsWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +111,12 @@
 				F3A2AD2B2EBBE1FB0090B177 /* Sources */,
 				F3A2AD2C2EBBE1FB0090B177 /* Frameworks */,
 				F3A2AD2D2EBBE1FB0090B177 /* Resources */,
+				F3B1AA0C2EBBE2000090B177 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F3B1AA0B2EBBE2000090B177 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F3A2AD312EBBE1FB0090B177 /* LiveLyrics */,
@@ -69,6 +127,28 @@
 			productName = LiveLyrics;
 			productReference = F3A2AD2F2EBBE1FB0090B177 /* LiveLyrics.app */;
 			productType = "com.apple.product-type.application";
+		};
+		F3B1AA062EBBE2000090B177 /* LiveLyricsWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F3B1AA092EBBE2000090B177 /* Build configuration list for PBXNativeTarget "LiveLyricsWidgetExtension" */;
+			buildPhases = (
+				F3B1AA032EBBE2000090B177 /* Sources */,
+				F3B1AA042EBBE2000090B177 /* Frameworks */,
+				F3B1AA052EBBE2000090B177 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F3B1AA022EBBE2000090B177 /* LiveLyricsWidget */,
+			);
+			name = LiveLyricsWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = LiveLyricsWidgetExtension;
+			productReference = F3B1AA012EBBE2000090B177 /* LiveLyricsWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +161,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					F3A2AD2E2EBBE1FB0090B177 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					F3B1AA062EBBE2000090B177 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -100,12 +183,20 @@
 			projectRoot = "";
 			targets = (
 				F3A2AD2E2EBBE1FB0090B177 /* LiveLyrics */,
+				F3B1AA062EBBE2000090B177 /* LiveLyricsWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		F3A2AD2D2EBBE1FB0090B177 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3B1AA052EBBE2000090B177 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +213,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F3B1AA032EBBE2000090B177 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F3B1AA0B2EBBE2000090B177 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3B1AA062EBBE2000090B177 /* LiveLyricsWidgetExtension */;
+			targetProxy = F3B1AA0A2EBBE2000090B177 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		F3A2AD382EBBE1FD0090B177 /* Debug */ = {
@@ -251,10 +357,14 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 968XHASLL5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "LiveLyrics needs access to Apple Music to detect the currently playing song and display synced lyrics.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -282,10 +392,14 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 968XHASLL5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "LiveLyrics needs access to Apple Music to detect the currently playing song and display synced lyrics.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -301,6 +415,64 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F3B1AA072EBBE2000090B177 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 968XHASLL5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtensionInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LiveLyricsWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.JosephBinu.LiveLyrics.LiveLyricsWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F3B1AA082EBBE2000090B177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 968XHASLL5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtensionInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LiveLyricsWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.JosephBinu.LiveLyrics.LiveLyricsWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -323,6 +495,15 @@
 			buildConfigurations = (
 				F3A2AD3B2EBBE1FD0090B177 /* Debug */,
 				F3A2AD3C2EBBE1FD0090B177 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F3B1AA092EBBE2000090B177 /* Build configuration list for PBXNativeTarget "LiveLyricsWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3B1AA072EBBE2000090B177 /* Debug */,
+				F3B1AA082EBBE2000090B177 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
